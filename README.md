@@ -8,11 +8,11 @@
 ## Baseline results
 | Q | Problem | Result |
 |---|---|---|
-| 1 | Positive, negative or zero | Solved with help |
-| 2 | Leap year | Solved with help |
-| 3 | Sum of 1 to n | Solved with help |
-| 4 | Multiplication table | Solved with help |
-| 5 | Count digits | Solved with help |
+| 1 | Positive, negative or zero | Solved without help |
+| 2 | Leap year | Solved without help |
+| 3 | Sum of 1 to n | Solved without help |
+| 4 | Multiplication table | Solved without help |
+| 5 | Count digits | Solved without help |
 
 Score: 5/5 solved without help
 
